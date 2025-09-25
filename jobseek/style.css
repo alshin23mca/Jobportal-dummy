@@ -1,0 +1,51 @@
+
+.bgbody{
+  
+  background: linear-gradient(10deg, rgba(59, 59, 59, 1) 0%, rgba(253, 187, 45, 1) 100%);
+    min-height: 100vh;
+}
+
+.logo{
+    width: 150px;
+    height: 80px;
+    padding: 5px;
+    border-radius: 30px;
+    overflow: hidden;
+
+}
+
+.logo > img{
+    height: 100%;
+    width: 100%;
+    object-fit:contain;
+    /* border-radius: 15px; */
+
+}
+
+/* Navbar */
+.navbar {
+  background-image: linear-gradient( 110.7deg,  rgba(74,123,157,1) 1.2%, rgba(15,33,43,1) 88.2% );
+  height: 80px;
+  
+  
+}
+.navbar .nav-link{
+    color: #ffd580;
+}
+
+/* Hero Section */
+.hero {
+  background: #3b3b3b;
+  background: linear-gradient(0deg, rgba(59, 59, 59, 1) 0%, rgba(253, 187, 45, 1) 100%);
+  min-height: 50vh;
+}
+
+.hero .highlight {
+  color: #ffd580;
+}
+
+.card{
+    background-color: #ffd580;
+}
+
+
